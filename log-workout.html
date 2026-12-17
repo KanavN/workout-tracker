@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">  
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Workout Tracker</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1>Log Workout</h1>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="log-workout.html">Log Workout</a>
+            <a href="workout-history.html">Workout History</a>
+        </nav>
+
+    </header>
+
+    <main>
+        <form action="/submit" method="post">
+            <label for="workout-date">Workout Date:</label>
+            <input type="date" id="workout-date" name="workout-date" required>
+
+            <br><br>
+
+            <label for="exercise">Exercise:</label>
+            <input type="text" id="exercise" name="exercise" required placeholder="Bench Press">
+
+            <br><br>
+
+            <label for="muscle-group">Muscle Group:</label>
+            <select id="muscle-group" name="muscle-group" required>
+                <option value="" disabled selected>Select muscle group</option>
+                <option value="chest">Chest</option>
+                <option value="back">Back</option>
+                <option value="arms">Arms</option>
+                <option value="shoulder">Shoulder</option>
+            </select>
+
+            <br><br>
+
+            <div class="stats-row">
+
+                <div class="form-group">
+                    <label for="sets">Sets:</label>
+                    <input type="number" id="sets" name="sets" required placeholder="2" min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="reps">Reps:</label>
+                    <input type="number" id="reps" name="reps" required placeholder="10" min="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="weights">Weight (in kg):</label>
+                    <input type="number" step="0.1" id="weights" name="weights" required placeholder="12.5" min="0">
+                </div>
+
+            </div>
+
+            <br><br>
+
+            <button type="submit">Submit workout log</button>
+        </form>
+
+    </main>
+
+</body>
+
+</html>

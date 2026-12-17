@@ -1,0 +1,177 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    color:#333333;   
+}
+
+header {
+     background-color: white;
+     padding: 20px;
+     text-align: center;
+     position: sticky;
+     top: 0;
+     z-index: 100;
+}
+
+main {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 8px;
+}
+
+form label {
+    display: block;
+    margin-bottom: 6px;
+}
+
+form input,
+form select {
+    margin-bottom: 36px;
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+h1, h2, h3 {
+    color: #222222;
+}
+
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 8px 12px;
+    border-radius: 5px;
+    transition: background-color 0.2s;
+}
+
+nav a:hover {
+    background-color: #e5e7eb;
+}
+
+a {
+    text-decoration: none;
+    color: #2563eb;
+}
+
+button {
+    background-color: black;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background-color 0.2s;
+}
+
+button:hover {
+    background-color: #333333;
+}
+
+.stats-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-group {
+    flex: 1;
+    min-width: 0;
+}
+
+@media (max-width: 600px) {
+    .stats-row {
+        flex-direction: column;
+    }
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px rgba(37, 99, 235, 0.3);
+}
+
+
+/* Dashboard css */
+
+#summary{
+    display: flex;
+   gap:15px;
+}
+
+.summary-card{
+    text-align: center;
+    background-color: aliceblue;
+    border-radius: 8px;
+    padding: 15px;
+    flex:1;
+}
+
+.summary-card h2 {
+    font-size: 18px;
+}
+
+.summary-card p{
+    padding-top: 10px;
+}
+
+#recent-workout{
+    margin-top:30px;
+    background-color:lavenderblush ;
+    padding:15px;
+    border-radius: 10px;
+}
+
+.exercise-entry{
+    margin: 25px;
+}
+
+@media (max-width:480px){
+    #summary{
+        flex-direction: column;
+    }
+    nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    }
+
+nav a {
+    white-space: nowrap;
+    margin: 0;
+    padding: 6px 5px;
+    font-size: 14px;
+    }
+}
+
+/* Workout History CSS */
+
+.workout{
+    margin-top:30px;
+    background-color:lavenderblush ;
+    padding:15px;
+    border-radius: 10px;
+}
+
+.workout h3{
+    margin-top: 20px;
+}
+
+.workout a {
+    display: inline-block;
+    margin-top: 10px;
+}
